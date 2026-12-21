@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ashish Gupta — Full-Stack Developer &amp; Engineer</title>
+<meta name="description" content="Portfolio of Ashish Gupta — MCA scholar, Full-Stack & React Native developer, and former automotive paint-shop engineer from Budaun, Uttar Pradesh.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- subtle ambient glow backdrop -->
+<div class="ambient-glow" aria-hidden="true"></div>
+
+<!-- corner registration marks -->
+<div class="reg-mark reg-tl" aria-hidden="true"></div>
+<div class="reg-mark reg-tr" aria-hidden="true"></div>
+<div class="reg-mark reg-bl" aria-hidden="true"></div>
+<div class="reg-mark reg-br" aria-hidden="true"></div>
+
+<!-- top scroll progress bar -->
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- live scroll telemetry HUD -->
+<div class="telemetry-hud" id="telemetryHud" aria-hidden="true">
+  <span class="telemetry-dot"></span>
+  <span class="telemetry-sec" id="telemetrySec">SEC 00 // HERO</span>
+  <span class="telemetry-pct" id="telemetryPct">00%</span>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#top" class="mark" aria-label="Ashish Gupta Home">AG<span class="mark-dot">.</span></a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#internships" class="nav-link">Internships</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#education" class="nav-link">Education</a>
+      <a href="#contact" class="nav-link nav-cta">Contact</a>
+    </nav>
+
+    <div class="header-tools">
+      <!-- Paint-shop inspired live accent swatch switcher -->
+      <div class="coat-picker" role="group" aria-label="Accent paint coat theme">
+        <span class="coat-label">COAT</span>
+        <button type="button" class="swatch-btn active" data-accent="#ff6b35" data-accent-ink="#1a0f08" data-name="Safety Orange" aria-label="Safety Orange theme" title="Safety Orange"></button>
+        <button type="button" class="swatch-btn" data-accent="#4fd1c5" data-accent-ink="#041918" data-name="Blueprint Cyan" aria-label="Blueprint Cyan theme" title="Blueprint Cyan"></button>
+        <button type="button" class="swatch-btn" data-accent="#f2b705" data-accent-ink="#1a1300" data-name="Signal Amber" aria-label="Signal Amber theme" title="Signal Amber"></button>
+        <button type="button" class="swatch-btn" data-accent="#8c6bff" data-accent-ink="#100824" data-name="Alloy Violet" aria-label="Alloy Violet theme" title="Alloy Violet"></button>
+      </div>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <div class="hero-status">
+        <span class="status-pulse"></span>
+        <span>Available for Full-Stack &amp; Frontend Roles · Budaun, Uttar Pradesh</span>
+      </div>
+
+      <p class="hero-kicker">
+        <span class="mono-prefix">&gt;_</span>
+        <span id="roleCycler">Full-Stack Developer</span><span class="typing-caret" aria-hidden="true"></span>
+      </p>
+
+      <h1 class="hero-name" id="stencilName">
+        <span class="line" data-text="ASHISH">ASHISH</span>
+        <span class="line" data-text="GUPTA">GUPTA</span>
+      </h1>
+
+      <p class="hero-tagline">
+        From robotic paint booths and PTCED quality lines to full-stack web &amp; mobile engineering. I build responsive products with <strong>React</strong>, <strong>React Native</strong>, <strong>Node.js</strong>, <strong>MongoDB</strong> &amp; <strong>MySQL</strong> — and I still think in tolerances.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#skills" class="btn btn-primary magnetic">Explore 3D Skills Globe</a>
+        <a href="#projects" class="btn btn-outline magnetic">Inspect Projects</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch →</a>
+      </div>
+
+      <div class="readout" role="group" aria-label="Quick facts">
+        <div class="readout-item">
+          <span class="readout-value">7.89</span>
+          <span class="readout-label">MCA CGPA · Invertis University</span>
+        </div>
+        <div class="readout-item">
+          <span class="readout-value">3</span>
+          <span class="readout-label">2026 Tech Internships</span>
+        </div>
+        <div class="readout-item">
+          <span class="readout-value">3+ yrs</span>
+          <span class="readout-label">Automotive Paint Engineering</span>
+        </div>
+        <div class="readout-item">
+          <span class="readout-value">4</span>
+          <span class="readout-label">Individual Full-Stack &amp; Mobile Builds</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INFINITE TECH MARQUEE -->
+  <div class="marquee-band" aria-hidden="true">
+    <div class="marquee-track">
+      <span>REACT.JS</span><i></i><span>REACT NATIVE</span><i></i><span>NODE.JS</span><i></i><span>EXPRESS.JS</span><i></i><span>MONGODB</span><i></i><span>MYSQL</span><i></i><span>JAVA + DSA</span><i></i><span>PYTHON</span><i></i><span>C++</span><i></i><span>JAVASCRIPT</span><i></i><span>TAILWIND CSS</span><i></i><span>GIT &amp; GITHUB</span><i></i><span>ANDROID STUDIO</span><i></i>
+      <span>REACT.JS</span><i></i><span>REACT NATIVE</span><i></i><span>NODE.JS</span><i></i><span>EXPRESS.JS</span><i></i><span>MONGODB</span><i></i><span>MYSQL</span><i></i><span>JAVA + DSA</span><i></i><span>PYTHON</span><i></i><span>C++</span><i></i><span>JAVASCRIPT</span><i></i><span>TAILWIND CSS</span><i></i><span>GIT &amp; GITHUB</span><i></i><span>ANDROID STUDIO</span><i></i>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="section-head">
+      <span class="section-tag">01 / About</span>
+      <h2>From the paint booth to the browser</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <p>I spent the first stretch of my career on the factory floor — operating robotic paint cells at <strong>Motherson Automotive</strong>, owning process quality across <strong>Mahindra &amp; Mahindra's</strong> paint shop, supporting operations at <strong>RR Parkon</strong>, and running PTCED shop work at <strong>Tata Motors</strong>. That environment taught me to read specs with precision: tolerances, sequencing, and how one station affects the whole line.</p>
+        <p>Now I'm pursuing my <strong>Master of Computer Application (MCA)</strong> at Invertis University, Bareilly (First Year CGPA <strong>7.89</strong>) and building full-stack web and mobile applications — pairing React and React Native on the front end with Node.js, Express.js, MySQL, and MongoDB underneath.</p>
+        <div class="about-facts">
+          <div class="about-fact"><strong>Based in</strong><span>Budaun, Uttar Pradesh</span></div>
+          <div class="about-fact"><strong>Currently Pursuing</strong><span>MCA, Invertis University Bareilly</span></div>
+          <div class="about-fact"><strong>Core Foundation</strong><span>Chemical in Paint Engineering</span></div>
+          <div class="about-fact"><strong>Primary Stack</strong><span>MERN · React Native · Java DSA</span></div>
+        </div>
+      </div>
+
+      <div class="about-panel reveal">
+        <div class="panel-header">
+          <span class="panel-label">PROCESS LOG // TIMELINE</span>
+          <span class="panel-badge">2014 → 2026</span>
+        </div>
+        <ul class="process-log">
+          <li><span class="pl-year">2014</span>Higher Secondary (10th), S.K.I.C. Budaun — 76%</li>
+          <li><span class="pl-year">2016</span>Senior Secondary (12th) · started Diploma in Chemical (Paint) Engineering</li>
+          <li><span class="pl-year">2019</span>Robotic Engineer in Paint Booth — Motherson Automotive, Ahmedabad</li>
+          <li><span class="pl-year">2020</span>Process Quality Engineer — Mahindra &amp; Mahindra, Nagpur (1 yr 7 mo)</li>
+          <li><span class="pl-year">2021–22</span>Assistant Engineer — RR Parkon &amp; Tata Motors (PTCED Shop)</li>
+          <li><span class="pl-year">2022–25</span>BCA at Ace (P.G.) Institute, Budaun (68.3%) · Library Mgmt System</li>
+          <li><span class="pl-year">2025–26</span>MCA (CGPA 7.89) · 3 dev internships · 3 full-stack &amp; mobile projects</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE TIMELINE -->
+  <section class="section section-alt" id="experience">
+    <div class="section-head">
+      <span class="section-tag">02 / Experience</span>
+      <h2>On the line</h2>
+      <p class="section-sub">Industrial engineering roles across automotive paint shops — the discipline behind how I architect and debug software.</p>
+    </div>
+
+    <ol class="timeline" id="expTimeline">
+      <div class="timeline-progress" id="timelineProgress" aria-hidden="true"></div>
+      <li class="timeline-item reveal">
+        <div class="tl-marker"></div>
+        <div class="tl-meta">
+          <span class="tl-date">Jul 2019 – Jan 2020</span>
+          <span class="tl-loc">Ahmedabad, Gujarat</span>
+        </div>
+        <div class="tl-body">
+          <h3>Technical Engineering Trainee</h3>
+          <p class="tl-org">Motherson Automotive Pvt. Ltd.</p>
+          <p>Robotic Engineer in Paint Booth — calibrated automated spray cells, monitored robotic parameters, and maintained consistent paint-booth output to spec.</p>
+        </div>
+      </li>
+      <li class="timeline-item reveal">
+        <div class="tl-marker"></div>
+        <div class="tl-meta">
+          <span class="tl-date">Jan 2020 – Sep 2021</span>
+          <span class="tl-loc">Nagpur, Maharashtra</span>
+        </div>
+        <div class="tl-body">
+          <h3>Diploma Engineering Trainee</h3>
+          <p class="tl-org">Mahindra &amp; Mahindra Pvt. Ltd.</p>
+          <p>Process Quality Engineer in Paint Shop — owned station-by-station consistency, defect checks, and process quality documentation for over 1 year 7 months.</p>
+        </div>
+      </li>
+      <li class="timeline-item reveal">
+        <div class="tl-marker"></div>
+        <div class="tl-meta">
+          <span class="tl-date">Sep 2021 – Jan 2022</span>
+          <span class="tl-loc">Khopoli, Maharashtra</span>
+        </div>
+        <div class="tl-body">
+          <h3>Assistant Engineer</h3>
+          <p class="tl-org">RR Parkon Pvt. Ltd.</p>
+          <p>Paint Shop Engineer — supported daily line operations, coating quality verification, and structured workflow checks.</p>
+        </div>
+      </li>
+      <li class="timeline-item reveal">
+        <div class="tl-marker"></div>
+        <div class="tl-meta">
+          <span class="tl-date">Jan 2022 – Aug 2022</span>
+          <span class="tl-loc">Pune, Maharashtra</span>
+        </div>
+        <div class="tl-body">
+          <h3>Assistant Engineer</h3>
+          <p class="tl-org">Tata Motors Pvt. Ltd.</p>
+          <p>PTCED Shop Engineer — managed pre-treatment and electro-deposition (PTCED) stage operations and process compliance on the automotive line.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- INTERNSHIPS -->
+  <section class="section" id="internships">
+    <div class="section-head">
+      <span class="section-tag">03 / Internships</span>
+      <h2>Where the stack got built</h2>
+      <p class="section-sub">Three hands-on software internships in 2026 spanning mobile development, MERN full-stack APIs, and modern frontend engineering.</p>
+    </div>
+
+    <div class="intern-list">
+      <article class="intern-card reveal spotlight-card">
+        <div class="intern-index">01</div>
+        <div class="intern-content">
+          <div class="intern-top">
+            <h3>FullStack Application Development Virtual Internship</h3>
+            <span class="intern-date">Apr 2026 – Jun 2026</span>
+          </div>
+          <p class="intern-org">Google (via EduSkills Foundation) · 2 months</p>
+          <ul class="intern-bullets">
+            <li>Built and trained Android/iOS development models using React Native.</li>
+            <li>Worked extensively with relational and NoSQL databases: MySQL and MongoDB.</li>
+            <li>Engineered Node.js, Express.js, REST APIs, Node with SQL, and Express with MongoDB workflows.</li>
+          </ul>
+          <div class="intern-tags">
+            <span>React Native</span><span>Node.js</span><span>Express.js</span><span>REST API</span><span>MySQL</span><span>MongoDB</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="intern-card reveal spotlight-card">
+        <div class="intern-index">02</div>
+        <div class="intern-content">
+          <div class="intern-top">
+            <h3>MERN Stack Web Development Internship</h3>
+            <span class="intern-date">Jun 2026 – Sep 2026</span>
+          </div>
+          <p class="intern-org">Unified Mentor Pvt. Ltd. · 3 months</p>
+          <ul class="intern-bullets">
+            <li>Built and trained web development models using HTML5, CSS3, JavaScript, and React.js (frameworks &amp; libraries).</li>
+            <li>Worked on MySQL and MongoDB databases with clean schema integration.</li>
+            <li>Implemented Node.js, Express.js, REST APIs, Node with SQL, and Express with MongoDB.</li>
+          </ul>
+          <div class="intern-tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React.js</span><span>Node.js</span><span>Express.js</span><span>MySQL</span><span>MongoDB</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="intern-card reveal spotlight-card">
+        <div class="intern-index">03</div>
+        <div class="intern-content">
+          <div class="intern-top">
+            <h3>Frontend Web Development Internship</h3>
+            <span class="intern-date">Sep 2026 – Oct 2026</span>
+          </div>
+          <p class="intern-org">Code Alpha Pvt. Ltd. · 1 month</p>
+          <ul class="intern-bullets">
+            <li>Built and trained responsive web development models using HTML5, CSS3, JavaScript, and React.js (frameworks &amp; libraries).</li>
+          </ul>
+          <div class="intern-tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React.js</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section section-alt" id="projects">
+    <div class="section-head-row">
+      <div class="section-head">
+        <span class="section-tag">04 / Projects</span>
+        <h2>Selected builds</h2>
+        <p class="section-sub">Click any project to open its technical spec sheet — stack, CSS techniques, process workflow, and core modules.</p>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="Filter projects">
+        <button type="button" class="filter-btn active" data-project-filter="all" role="tab" aria-selected="true">All (4)</button>
+        <button type="button" class="filter-btn" data-project-filter="fullstack" role="tab" aria-selected="false">Full-Stack Web</button>
+        <button type="button" class="filter-btn" data-project-filter="mobile" role="tab" aria-selected="false">Mobile App</button>
+      </div>
+    </div>
+
+    <div class="project-grid" id="projectGrid">
+      <article class="project-card reveal spotlight-card" data-category="fullstack" data-project-id="paint" style="--swatch:#FF6B35" tabindex="0" role="button" aria-label="Inspect Smart Wall Paint Visualizer project spec">
+        <div class="project-swatch"></div>
+        <div class="project-body">
+          <div class="project-meta-top">
+            <span class="project-date">Jun – Jul 2026</span>
+            <span class="project-badge">Individual</span>
+          </div>
+          <h3>E-Commerce (Smart Wall Paint Visualizer)</h3>
+          <p>Full-stack e-commerce website bridging my paint-engineering roots with web dev — product listing, detail views, and cart UI backed by Node, Express &amp; MongoDB.</p>
+          <div class="project-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Node.js</span><span>MongoDB</span></div>
+          <span class="project-cta">Inspect spec sheet →</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal spotlight-card" data-category="mobile" data-project-id="inventory" style="--swatch:#4FD1C5" tabindex="0" role="button" aria-label="Inspect Inventory Management Mobile App project spec">
+        <div class="project-swatch"></div>
+        <div class="project-body">
+          <div class="project-meta-top">
+            <span class="project-date">Jul – Aug 2026</span>
+            <span class="project-badge">Individual</span>
+          </div>
+          <h3>Responsive Inventory Management App</h3>
+          <p>Cross-platform mobile application built with React Native for tracking stock with Add Items, Delete Items, and All Items views using responsive app layouts.</p>
+          <div class="project-tags"><span>React Native</span><span>Flexbox</span><span>CSS Grid</span><span>Responsive UI</span></div>
+          <span class="project-cta">Inspect spec sheet →</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal spotlight-card" data-category="fullstack" data-project-id="visa" style="--swatch:#F2B705" tabindex="0" role="button" aria-label="Inspect Smart Visa Travel Document Tracker project spec">
+        <div class="project-swatch"></div>
+        <div class="project-body">
+          <div class="project-meta-top">
+            <span class="project-date">Mar – Apr 2026</span>
+            <span class="project-badge">Individual</span>
+          </div>
+          <h3>Smart Visa Travel Document Tracker</h3>
+          <p>Full-stack web application designed with end-to-end wireframing, requirement analysis, responsive Flexbox/Grid UI, Node/Express backend, and MongoDB storage.</p>
+          <div class="project-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Express.js</span><span>MongoDB</span></div>
+          <span class="project-cta">Inspect spec sheet →</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal spotlight-card" data-category="fullstack" data-project-id="library" style="--swatch:#8C6BFF" tabindex="0" role="button" aria-label="Inspect Library Management System project spec">
+        <div class="project-swatch"></div>
+        <div class="project-body">
+          <div class="project-meta-top">
+            <span class="project-date">May – Jun 2025</span>
+            <span class="project-badge">Individual</span>
+          </div>
+          <h3>Library Management System</h3>
+          <p>Full-stack React.js, Node.js, Express.js, and MongoDB web application planned through UI wireframing, responsive CSS Grid layouts, and testing &amp; debugging.</p>
+          <div class="project-tags"><span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span></div>
+          <span class="project-cta">Inspect spec sheet →</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE 3D SKILLS GLOBE -->
+  <section class="section skills-section" id="skills">
+    <div class="section-head">
+      <span class="section-tag">05 / Skills Globe</span>
+      <h2>Interactive skill orbit</h2>
+      <p class="section-sub">Drag the 3D globe to rotate, filter by category, or click any orbiting skill to inspect where it was applied.</p>
+    </div>
+
+    <div class="globe-layout">
+      <!-- Left: Interactive 3D Canvas Globe -->
+      <div class="globe-stage reveal" id="globeStage">
+        <canvas id="skillsGlobe" aria-label="Interactive 3D rotating globe of Ashish Gupta's technical skills"></canvas>
+
+        <div class="globe-hud-top">
+          <span class="globe-coord" id="globeCoord">ORBIT // 0.0° · 0.0°</span>
+          <div class="globe-controls">
+            <button type="button" class="mini-btn" id="globePauseBtn" aria-label="Pause or resume rotation">Pause</button>
+            <button type="button" class="mini-btn" id="globeResetBtn" aria-label="Reset globe orientation">Reset</button>
+          </div>
+        </div>
+
+        <div class="globe-hint">Drag to spin · Hover to focus · Click node to inspect</div>
+      </div>
+
+      <!-- Right: Category Filter, Inspector Readout & Categorized Chips -->
+      <div class="skills-sidebar reveal">
+        <div class="skill-filters" role="tablist" aria-label="Filter skills by category">
+          <button type="button" class="skill-pill active" data-cat="all">All Skills</button>
+          <button type="button" class="skill-pill" data-cat="lang">Languages &amp; Frameworks</button>
+          <button type="button" class="skill-pill" data-cat="tools">Tools &amp; IDEs</button>
+          <button type="button" class="skill-pill" data-cat="db">Databases</button>
+          <button type="button" class="skill-pill" data-cat="other">Other</button>
+        </div>
+
+        <div class="skill-inspector" id="skillInspector" aria-live="polite">
+          <div class="inspector-top">
+            <span class="inspector-cat" id="inspCat">ORBIT INSPECTOR</span>
+            <span class="inspector-dot" id="inspDot"></span>
+          </div>
+          <h3 class="inspector-name" id="inspName">React.js</h3>
+          <p class="inspector-desc" id="inspDesc">Used across the Library Management System, MERN Stack Internship (Unified Mentor), and Code Alpha frontend builds.</p>
+          <div class="inspector-legend">
+            <span><i class="lg-lang"></i> Languages</span>
+            <span><i class="lg-tools"></i> Tools</span>
+            <span><i class="lg-db"></i> Databases</span>
+            <span><i class="lg-other"></i> Other</span>
+          </div>
+        </div>
+
+        <div class="skills-matrix">
+          <div class="matrix-group" data-group="lang">
+            <h4>Programming Languages &amp; Frameworks</h4>
+            <div class="chip-list">
+              <button type="button" class="skill-chip" data-skill="C++">C++</button>
+              <button type="button" class="skill-chip" data-skill="Core Java">Core Java</button>
+              <button type="button" class="skill-chip" data-skill="Python">Python</button>
+              <button type="button" class="skill-chip" data-skill="Java with DSA">Java with DSA</button>
+              <button type="button" class="skill-chip" data-skill="JavaScript">JavaScript</button>
+              <button type="button" class="skill-chip" data-skill="HTML5">HTML5</button>
+              <button type="button" class="skill-chip" data-skill="CSS3">CSS3</button>
+              <button type="button" class="skill-chip" data-skill="Bootstrap">Bootstrap CSS</button>
+              <button type="button" class="skill-chip" data-skill="Tailwind">Tailwind CSS</button>
+              <button type="button" class="skill-chip active" data-skill="React.js">React.js</button>
+              <button type="button" class="skill-chip" data-skill="React Native">React Native</button>
+              <button type="button" class="skill-chip" data-skill="Node.js">Node.js</button>
+              <button type="button" class="skill-chip" data-skill="Express.js">Express.js</button>
+            </div>
+          </div>
+
+          <div class="matrix-group" data-group="tools">
+            <h4>Tools &amp; IDEs</h4>
+            <div class="chip-list">
+              <button type="button" class="skill-chip" data-skill="Git">Git</button>
+              <button type="button" class="skill-chip" data-skill="GitHub">GitHub</button>
+              <button type="button" class="skill-chip" data-skill="Jupyter">Jupyter Notebook</button>
+              <button type="button" class="skill-chip" data-skill="VS Code">VS Code</button>
+              <button type="button" class="skill-chip" data-skill="Android Studio">Android Studio (AVD Emulator)</button>
+            </div>
+          </div>
+
+          <div class="matrix-group" data-group="db">
+            <h4>Databases</h4>
+            <div class="chip-list">
+              <button type="button" class="skill-chip" data-skill="MySQL">MySQL</button>
+              <button type="button" class="skill-chip" data-skill="MongoDB">MongoDB</button>
+            </div>
+          </div>
+
+          <div class="matrix-group" data-group="other">
+            <h4>Other &amp; Core Practices</h4>
+            <div class="chip-list">
+              <button type="button" class="skill-chip" data-skill="MS Office">MS Office</button>
+              <button type="button" class="skill-chip" data-skill="REST API">REST API</button>
+              <button type="button" class="skill-chip" data-skill="Flexbox & Grid">Flexbox &amp; CSS Grid</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION, CERTIFICATIONS & LEADERSHIP -->
+  <section class="section section-alt" id="education">
+    <div class="section-head">
+      <span class="section-tag">06 / Education &amp; Recognition</span>
+      <h2>Coursework, certifications &amp; leadership</h2>
+    </div>
+
+    <div class="edu-list">
+      <div class="edu-row reveal">
+        <div class="edu-main">
+          <h3>Master of Computer Application (MCA)</h3>
+          <p>Invertis University, Bareilly — Currently pursuing</p>
+        </div>
+        <div class="edu-score">
+          <span class="edu-score-value">7.89</span>
+          <span class="edu-score-label">CGPA · First Year</span>
+        </div>
+      </div>
+      <div class="edu-row reveal">
+        <div class="edu-main">
+          <h3>Bachelor of Computer Application (BCA)</h3>
+          <p>Ace (P.G.) Institute of Management &amp; Technology, Budaun — 2022–2025</p>
+        </div>
+        <div class="edu-score">
+          <span class="edu-score-value">68.3%</span>
+        </div>
+      </div>
+      <div class="edu-row reveal">
+        <div class="edu-main">
+          <h3>Diploma, Chemical in Paint Engineering</h3>
+          <p>Govt. Polytechnic, Budaun — 2016–2019</p>
+        </div>
+        <div class="edu-score">
+          <span class="edu-score-value">71%</span>
+        </div>
+      </div>
+      <div class="edu-row reveal">
+        <div class="edu-main">
+          <h3>Senior Secondary (12th)</h3>
+          <p>S.K.I.C., Budaun — 2016</p>
+        </div>
+        <div class="edu-score">
+          <span class="edu-score-value">59.4%</span>
+        </div>
+      </div>
+      <div class="edu-row reveal">
+        <div class="edu-main">
+          <h3>Higher Secondary (10th)</h3>
+          <p>S.K.I.C., Budaun — 2014</p>
+        </div>
+        <div class="edu-score">
+          <span class="edu-score-value">76%</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tabbed Certifications / Leadership & Awards panel -->
+    <div class="cert-panel reveal">
+      <div class="cert-tabs" role="tablist" aria-label="Certifications and Leadership">
+        <button type="button" class="cert-tab active" data-tab="certs" role="tab" aria-selected="true">Certifications (7)</button>
+        <button type="button" class="cert-tab" data-tab="awards" role="tab" aria-selected="false">Leadership &amp; Awards (6)</button>
+      </div>
+
+      <ul class="cert-list tab-pane active" id="tab-certs" role="tabpanel">
+        <li>Internship (4 weeks) — Pushkar Paint Industry, Lucknow</li>
+        <li>Internship (6 months) — Motherson Automotive India Pvt. Ltd., Ahmedabad</li>
+        <li>Work Experience (1 year 7 months) — Mahindra &amp; Mahindra Pvt. Ltd., Nagpur</li>
+        <li>Certificate of Internship — EduSkills Google Android/iOS Development Virtual Internship</li>
+        <li>Certificate of Internship — Unified Mentor Pvt. Ltd. Full-Stack Web Development</li>
+        <li>Certificate of Participation — AlgoUniversity Graph Theory &amp; DSA Programming Camp</li>
+        <li>Certificate of Participation — Infinity Personality Development Boardroom Battle Competition</li>
+      </ul>
+
+      <ul class="cert-list tab-pane" id="tab-awards" role="tabpanel" hidden>
+        <li>Internship (4 weeks) — Pushkar Paint Industry, Lucknow</li>
+        <li>Internship (6 months) — Motherson Automotive India Pvt. Ltd., Ahmedabad</li>
+        <li>Worked at Mahindra &amp; Mahindra Pvt. Ltd., Nagpur (1 year 7 months)</li>
+        <li>Certificate of Internship — EduSkills Google Android/iOS Development Virtual Internship</li>
+        <li>Certificate of Internship — Unified Mentor Pvt. Ltd. Full-Stack Web Development</li>
+        <li>Certificate of Participation — Infinity Personality Development Boardroom Battle Competition</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="contact-inner">
+      <div class="section-head">
+        <span class="section-tag">07 / Contact</span>
+        <h2>Let's build something that holds up.</h2>
+        <p class="section-sub">Open to full-stack, MERN, React Native, and frontend engineering roles, internships, and collaborative builds.</p>
+      </div>
+
+      <div class="contact-layout">
+        <div class="contact-grid">
+          <div class="contact-card reveal spotlight-card">
+            <a class="contact-link" href="mailto:8000ashishgupta@gmail.com">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M3 5h18v14H3z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              </span>
+              <span class="contact-label">Email</span>
+              <span class="contact-value">8000ashishgupta@gmail.com</span>
+            </a>
+            <button type="button" class="copy-btn" data-copy="8000ashishgupta@gmail.com">Copy</button>
+          </div>
+
+          <div class="contact-card reveal spotlight-card">
+            <a class="contact-link" href="tel:+918868984621">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M6 3c1 3 2 5 3.5 6.5C11 11 12 12 13.5 13.5c1.5 1.5 3.5 2.5 6.5 3.5l1-3-4-2-2 1.5c-1.5-1-3-2.5-4-4L12.5 7l-2-4-3 1z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="contact-label">Phone</span>
+              <span class="contact-value">+91 88689 84621</span>
+            </a>
+            <button type="button" class="copy-btn" data-copy="+918868984621">Copy</button>
+          </div>
+
+          <div class="contact-card reveal spotlight-card">
+            <a class="contact-link" href="https://github.com/As-ish" target="_blank" rel="noopener">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.4 9.4 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.35 4.68-4.58 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z" fill="currentColor"/></svg>
+              </span>
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">github.com/As-ish ↗</span>
+            </a>
+          </div>
+
+          <div class="contact-card reveal spotlight-card">
+            <a class="contact-link" href="https://www.linkedin.com/feed/" target="_blank" rel="noopener">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="8.5" r="1.2" fill="currentColor"/><path d="M7 11.5h2v6H7zM11 11.5h2v.9c.5-.7 1.2-1.1 2.1-1.1 1.7 0 2.4 1.1 2.4 3v3.2h-2v-2.9c0-1-.4-1.5-1.1-1.5-.8 0-1.4.6-1.4 1.7v2.7h-2z" fill="currentColor"/></svg>
+              </span>
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">Connect on LinkedIn ↗</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="panel-label">DIRECT DISPATCH // SEND A MESSAGE</div>
+          <div class="form-row">
+            <label for="senderName">Name</label>
+            <input type="text" id="senderName" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-row">
+            <label for="senderEmail">Email</label>
+            <input type="email" id="senderEmail" name="email" placeholder="you@company.com" required>
+          </div>
+          <div class="form-row">
+            <label for="senderMsg">Message</label>
+            <textarea id="senderMsg" name="message" rows="3" placeholder="Tell me about the role or project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Compose Email →</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- PROJECT SPEC MODAL -->
+<div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div class="modal-sheet">
+    <button type="button" class="modal-close" id="modalClose" aria-label="Close project details">✕</button>
+    <div class="modal-bar" id="modalBar"></div>
+    <div class="modal-body">
+      <div class="modal-meta">
+        <span class="project-date" id="modalDate"></span>
+        <span class="project-badge" id="modalType">Individual Project</span>
+      </div>
+      <h3 id="modalTitle">Project Title</h3>
+      <p id="modalSummary"></p>
+
+      <div class="modal-specs">
+        <div class="spec-block">
+          <h4>Technologies Used</h4>
+          <div class="project-tags" id="modalTech"></div>
+        </div>
+        <div class="spec-block">
+          <h4>CSS / Layout Techniques</h4>
+          <ul class="spec-list" id="modalCss"></ul>
+        </div>
+        <div class="spec-block" id="modalProcBlock">
+          <h4>Engineering Processes</h4>
+          <ul class="spec-list" id="modalProcesses"></ul>
+        </div>
+        <div class="spec-block">
+          <h4>Identified Core Features</h4>
+          <ul class="spec-list" id="modalFeatures"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<footer class="site-footer">
+  <p>Ashish Gupta — Budaun, Uttar Pradesh</p>
+  <p class="footer-note">Built with HTML, CSS &amp; Vanilla JavaScript · Interactive 3D Canvas Globe</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
